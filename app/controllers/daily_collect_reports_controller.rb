@@ -44,6 +44,6 @@ class DailyCollectReportsController < ApplicationController
   end
 
   def dcr_params
-    params.require(:daily_collect_report).permit(:hospital_name, :doctor_name, :sample_product_name, :quantity_distributed, :report_date)
+    params.require(:daily_collect_report).permit(:hospital_name, :doctor_name, :sample_product_name, :sample_product_quantity, :billing_order_quantity, :report_date)
   end
 end

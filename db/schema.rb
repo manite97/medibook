@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.2].define(version: 2025_11_10_132040) do
+ActiveRecord::Schema[7.2].define(version: 2026_01_05_172748) do
   create_table "daily_collect_reports", charset: "utf8mb3", force: :cascade do |t|
     t.string "hospital_name"
     t.string "doctor_name", null: false
@@ -90,6 +90,15 @@ ActiveRecord::Schema[7.2].define(version: 2025_11_10_132040) do
     t.string "user_name"
     t.index ["email"], name: "index_users_on_email", unique: true
     t.index ["user_name"], name: "index_users_on_user_name"
+  end
+
+  create_table "visits", charset: "utf8mb3", force: :cascade do |t|
+    t.string "doctor_name"
+    t.string "doctor_department"
+    t.date "visit_date"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.string "hospital_name"
   end
 
   add_foreign_key "daily_collect_reports", "users"

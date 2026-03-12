@@ -47,7 +47,11 @@
   </div>
 
   <!-- Optional Footer / Actions -->
-  <div class="extra-actions" style="margin-top: 2rem; display: flex; gap: 1rem;">
-    <%= link_to "Delete", daily_collect_report_path(@dcr), method: :delete, data: { confirm: "Are you sure?" }, class: "button delete-button", style: "padding: 0.5rem 1rem; background-color: #EF4444; color: white; border-radius: 0.3rem; text-decoration: none;" %>
+  <div class="extra-actions mt-4" style="text-align: right;">
+    <%= link_to "Delete",
+        daily_collect_report_path(@dcr),
+        data: { turbo_method: :delete, turbo_confirm: "Are you sure you want to delete this report?" },
+        class: "btn btn-danger",
+        style: "background-color: #EF4444; color: white; border-radius: 0.4rem; padding: 0.5rem 1rem; text-decoration: none;" %>
   </div>
 </div>

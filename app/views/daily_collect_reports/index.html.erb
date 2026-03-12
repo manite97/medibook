@@ -25,7 +25,7 @@
               </td>
               <td class="text-end">
                 <%= link_to "View", daily_collect_report_path(dcr), class: "btn btn-sm btn-outline-primary me-2" %>
-                <%= button_to "Delete", daily_collect_reports_path(dcr), method: :delete, form: { class: "d-inline" }, data: { confirm: "Are you sure you want to delete #{dcr.report_date}?" }, class: "btn btn-sm btn-danger" %>
+                <%= button_to "Delete", daily_collect_report_path(dcr), method: :delete, form: { class: "d-inline" }, data: { confirm: "Are you sure you want to delete #{dcr.report_date}?" }, class: "btn btn-sm btn-danger" %>
               </td>
             </tr>
           <% end %>
